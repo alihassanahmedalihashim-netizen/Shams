@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محل محمد عبدالله أحمد قائد - تقنيات الطاقة الشمسية والمياه</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF9800;
+            --primary-dark: #F57C00;
+            --secondary: #2196F3;
+            --secondary-dark: #1976D2;
+            --light: #FFF8E1;
+            --dark: #1A237E;
+            --success: #4CAF50;
+            --whatsapp: #25D366;
+            --gray: #f5f5f5;
+            --gray-dark: #757575;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 20px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .logo-icon {
+            font-size: 2.5rem;
+            margin-left: 10px;
+            color: var(--primary);
+        }
+        
+        .logo-text h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+        
+        .logo-text p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .header-slogan {
+            font-size: 1.5rem;
+            margin: 15px 0;
+            color: var(--light);
+        }
+        
+        .header-highlight {
+            background-color: var(--primary);
+            padding: 10px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            font-weight: bold;
+            margin: 10px 0;
+            box-shadow: var(--shadow);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(255, 152, 0, 0.1), rgba(33, 150, 243, 0.1)), url('https://images.unsplash.com/photo-1564053489984-317bbd824340?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 80px 0;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow);
+            margin: 10px;
+        }
+        
+        .whatsapp-button {
+            background-color: var(--whatsapp);
+        }
+        
+        .whatsapp-button:hover {
+            background-color: #1da851;
+        }
+        
+        .cta-button:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .button-group {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--dark);
+            display: inline-block;
+            padding-bottom: 15px;
+            position: relative;
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 4px;
+            background-color: var(--primary);
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+        }
+        
+        /* Services Section */
+        .services {
+            background-color: var(--gray);
+        }
+        
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .service-icon {
+            background: linear-gradient(to right, var(--primary), var(--primary-dark));
+            color: white;
+            font-size: 2.5rem;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .service-content {
+            padding: 25px;
+        }
+        
+        .service-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        .service-content ul {
+            list-style-type: none;
+            margin-top: 15px;
+        }
+        
+        .service-content li {
+            padding: 8px 0;
+            border-bottom: 1px dashed #eee;
+            position: relative;
+            padding-right: 25px;
+        }
+        
+        .service-content li:before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: var(--success);
+            font-weight: bold;
+        }
+        
+        /* Features Section */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .feature-item {
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .feature-item:hover {
+            background-color: var(--light);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        
+        .feature-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        /* About Section */
+        .about {
+            background-color: var(--light);
+        }
+        
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .about-text {
+            max-width: 800px;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+        
+        .quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--dark);
+            padding: 30px;
+            border-right: 5px solid var(--primary);
+            background-color: white;
+            border-radius: 10px;
+            margin: 30px 0;
+            box-shadow: var(--shadow);
+        }
+        
+        /* Contact Section */
+        .contact {
+            background-color: var(--gray);
+        }
+        
+        .contact-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+        }
+        
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+        
+        .contact-info h3 {
+            color: var(--dark);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--primary);
+        }
+        
+        .contact-detail {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .contact-detail i {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-left: 15px;
+            width: 30px;
+        }
+        
+        .whatsapp-detail i {
+            color: var(--whatsapp);
+        }
+        
+        .phone-detail i {
+            color: var(--secondary);
+        }
+        
+        .contact-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: var(--transition);
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .contact-btn i {
+            margin-left: 8px;
+        }
+        
+        .btn-whatsapp {
+            background-color: var(--whatsapp);
+            color: white;
+        }
+        
+        .btn-whatsapp:hover {
+            background-color: #1da851;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+        }
+        
+        .btn-call {
+            background-color: var(--secondary);
+            color: white;
+        }
+        
+        .btn-call:hover {
+            background-color: var(--secondary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(33, 150, 243, 0.3);
+        }
+        
+        .hashtags {
+            margin-top: 30px;
+        }
+        
+        .hashtag {
+            display: inline-block;
+            background-color: #e3f2fd;
+            color: var(--secondary);
+            padding: 8px 15px;
+            border-radius: 30px;
+            margin: 5px;
+            font-size: 0.9rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 50px 0 20px;
+            text-align: center;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .footer-logo {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        .footer-contact {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            margin: 20px 0;
+        }
+        
+        .footer-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .footer-contact-item i {
+            color: var(--primary);
+        }
+        
+        .copyright {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            width: 100%;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* Floating WhatsApp Button */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background-color: var(--whatsapp);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        
+        .floating-whatsapp:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .service-grid, .feature-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 50px 0;
+            }
+            
+            .button-group {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .cta-button {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+            }
+            
+            .floating-whatsapp {
+                bottom: 20px;
+                left: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 1.7rem;
+            }
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease forwards;
+        }
+        
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+        
+        /* Decorative Elements */
+        .sun-icon {
+            color: #FFC107;
+            animation: rotate 20s linear infinite;
+        }
+        
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .water-icon {
+            color: var(--secondary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/967777075395" class="floating-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-solar-panel sun-icon"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>محل محمد عبدالله أحمد قائد</h1>
+                        <p>تقنيات الطاقة والمياه</p>
+                    </div>
+                </div>
+                <div class="header-slogan">
+                    <i class="fas fa-sun water-icon"></i> وداعاً لارتفاع تكاليف الوقود.. ومرحباً بطاقة الشمس الدائمة! <i class="fas fa-sun sun-icon"></i>
+                </div>
+                <div class="header-highlight">
+                    ⚡️ طاقتك من الشمس مجانية!
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="fade-in">الحل الأمثل لرفع المياه من الآبار الارتوازية</h2>
+                <p class="fade-in delay-1">نضع بين يديك خلاصة التكنولوجيا الحديثة لضمان تدفق المياه إلى مزارعكم ومنشآتكم دون انقطاع وبأقل التكاليف وأعلى كفاءة.</p>
+                <div class="button-group">
+                    <a href="#contact" class="cta-button fade-in delay-2">تواصل معنا الآن <i class="fas fa-arrow-left"></i></a>
+                    <a href="tel:777075395" class="cta-button fade-in delay-3">اتصل بنا الآن <i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>منظومات متكاملة لرفع المياه من الآبار الارتوازية</h2>
+            </div>
+            
+            <div class="service-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>ألواح شمسية عالية الجودة</h3>
+                        <p>قدرات توليد فائقة حتى في الأجواء الغائمة، ومن كبرى الشركات العالمية.</p>
+                        <ul>
+                            <li>كفاءة عالية في التحويل</li>
+                            <li>تحمل الظروف الجوية القاسية</li>
+                            <li>ضمان طويل الأمد</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card fade-in delay-1">
+                    <div class="service-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>غطاسات أعماق متطورة</h3>
+                        <p>تشكيلة واسعة من الغطاسات التي تتحمل العمل الشاق وتلائم مختلف أعماق الآبار.</p>
+                        <ul>
+                            <li>غطاسات لجميع الأعماق</li>
+                            <li>محركات قوية وموثوقة</li>
+                            <li>تصميم متين طويل الأمد</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card fade-in delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>مستلزمات الطاقة والتخزين</h3>
+                        <p>كل ما تحتاجه لتجهيز بئرك بأحدث المواصفات العالمية.</p>
+                        <ul>
+                            <li>مواطير كهربائية بأداء قوي</li>
+                            <li>مواسير وأنابيب ضغط عالي</li>
+                            <li>أسلاك توصيل ومستلزمات فنية</li>
+                            <li>كابلات نحاسية معزولة</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>حلول الطاقة والتخزين لجميع الاحتياجات</h2>
+            </div>
+            
+            <div class="feature-grid">
+                <div class="feature-item fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-car-battery"></i>
+                    </div>
+                    <h3>البطاريات بأنواعها</h3>
+                    <p>بجميع الأحجام والأنواع (جل، أسيد، ليثيوم) لتناسب المنازل، المزارع، والمحلات التجارية.</p>
+                </div>
+                
+                <div class="feature-item fade-in delay-1">
+                    <div class="feature-icon">
+                        <i class="fas fa-charging-station"></i>
+                    </div>
+                    <h3>منظمات الشحن والمحولات</h3>
+                    <p>Inverters لتحويل طاقة الشمس إلى كهرباء مستقرة تحمي أجهزتكم.</p>
+                </div>
+                
+                <div class="feature-item fade-in delay-2">
+                    <div class="feature-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>قطع الغيار والمستلزمات</h3>
+                    <p>نوفر قطع الغيار والمستلزمات الدقيقة التي لن تجدها في مكان آخر.</p>
+                </div>
+                
+                <div class="feature-item fade-in delay-3">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>الجودة المضمونة</h3>
+                    <p>نختار منتجاتنا بعناية لضمان كفاءة العمل في أصعب الظروف المناخية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>لماذا تختارنا؟</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text fade-in">
+                    <p>تحت إدارة <strong>الأستاذ محمد عبدالله أحمد قائد</strong>، نلتزم بتقديم الأفضل دائماً من خلال خبرة ومصداقية عالية في مجال تقنيات الطاقة الشمسية ورفع المياه من الآبار الارتوازية.</p>
+                </div>
+                
+                <div class="quote fade-in delay-1">
+                    "الزراعة هي الروح، والمياه هي الحياة! 🌱💧 ولأن بئرك هو استثمارك الأهم، نحن نوفر لك كل مستلزمات رفع المياه بأحدث تقنيات الطاقة الشمسية."
+                </div>
+                
+                <div class="feature-grid fade-in delay-2">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>الخبرة والمصداقية</h3>
+                        <p>إدارة خبيرة تضمن لك منتجات عالية الجودة وخدمة ممتازة.</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h3>تنوع الخيارات</h3>
+                        <p>تشكيلة واسعة تلبي جميع احتياجاتك من الطاقة الشمسية ورفع المياه.</p>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>الجودة المضمونة</h3>
+                        <p>نختار منتجاتنا بعناية لضمان كفاءة العمل في أصعب الظروف.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>زورونا الآن في قلب العاصمة صنعاء</h2>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info fade-in">
+                    <h3><i class="fas fa-map-marker-alt"></i> معلومات الاتصال</h3>
+                    <div class="contact-detail">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <p><strong>العنوان:</strong> صنعاء - شارع خولان</p>
+                            <p>في قلب العاصمة صنعاء، موقعنا سهل الوصول</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail phone-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <p><strong>الهاتف:</strong> 777075395</p>
+                            <p>متاحون للرد على استفساراتكم خلال ساعات العمل</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail whatsapp-detail">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <p><strong>واتساب:</strong> 777075395</p>
+                            <p>راسلنا على واتساب للحصول على استشارة فنية مجانية</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <p><strong>الإدارة:</strong> محمد عبدالله أحمد قائد</p>
+                            <p>خبرة طويلة في مجال تقنيات الطاقة والمياه</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-actions">
+                        <a href="tel:777075395" class="contact-btn btn-call">
+                            <i class="fas fa-phone"></i> اتصل الآن
+                        </a>
+                        <a href="https://wa.me/967777075395" class="contact-btn btn-whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i> راسلنا على واتساب
+                        </a>
+                    </div>
+                    
+                    <div class="hashtags">
+                        <span class="hashtag">#طاقة_شمسية</span>
+                        <span class="hashtag">#صنعاء</span>
+                        <span class="hashtag">#زراعة</span>
+                        <span class="hashtag">#آبار_ارتوازية</span>
+                        <span class="hashtag">#شارع_خولان</span>
+                    </div>
+                </div>
+                
+                <div class="contact-info fade-in delay-1">
+                    <h3><i class="fas fa-check-circle"></i> ما نقدمه لكم</h3>
+                    <div class="contact-detail">
+                        <i class="fas fa-check" style="color: var(--success);"></i>
+                        <div>ألواح شمسية بأعلى كفاءة</div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-check" style="color: var(--success);"></i>
+                        <div>غطاسات أعماق ومواطير كهربائية جبارة</div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-check" style="color: var(--success);"></i>
+                        <div>مواسير وأسلاك توصيل (جودة أصلية)</div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-check" style="color: var(--success);"></i>
+                        <div>بطاريات بجميع الأحجام (جل - أسيد - ليثيوم)</div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-check" style="color: var(--success);"></i>
+                        <div>منظمات شحن ومحولات (Inverters)</div>
+                    </div>
+                    
+                    <div class="contact-detail">
+                        <i class="fas fa-check" style="color: var(--success);"></i>
+                        <div>استشارة فنية واختيار المنظومة الأنسب</div>
+                    </div>
+                    
+                    <div style="margin-top: 30px; padding: 15px; background-color: var(--light); border-radius: 10px; border-right: 4px solid var(--primary);">
+                        <p style="font-weight: bold; color: var(--dark);">
+                            <i class="fas fa-sun" style="color: #FF9800; margin-left: 8px;"></i>
+                            لا تشيل هم الديزل بعد اليوم.. طاقتك من الشمس مجانية! ⚡️
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-solar-panel sun-icon"></i>
+                </div>
+                <p>محل محمد عبدالله أحمد قائد لتقنيات الطاقة والمياه</p>
+                <p>الحل الأمثل لرفع المياه من الآبار الارتوازية بتقنيات الطاقة الشمسية</p>
+                
+                <div class="footer-contact">
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>777075395</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>777075395 (واتساب)</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>صنعاء - شارع خولان</span>
+                    </div>
+                </div>
+                
+                <div class="copyright">
+                    <p>© 2023 محل محمد عبدالله أحمد قائد - تقنيات الطاقة والمياه. جميع الحقوق محفوظة.</p>
+                    <p>صنعاء - شارع خولان | تحت إدارة الأستاذ: محمد عبدالله أحمد قائد</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple animation on scroll
+        document.addEventListener('DOMContentLoaded', function() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            const fadeInOnScroll = function() {
+                fadeElements.forEach(element => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    const elementVisible = 150;
+                    
+                    if (elementTop < window.innerHeight - elementVisible) {
+                        element.style.opacity = "1";
+                        element.style.transform = "translateY(0)";
+                    }
+                });
+            };
+            
+            // Set initial state
+            fadeElements.forEach(element => {
+                element.style.opacity = "0";
+                element.style.transform = "translateY(20px)";
+                element.style.transition = "opacity 0.8s ease, transform 0.8s ease";
+            });
+            
+            // Check on scroll
+            window.addEventListener('scroll', fadeInOnScroll);
+            
+            // Check on load
+            fadeInOnScroll();
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
